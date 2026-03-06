@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CurrencyFlow</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+
+<body>
+    <header>
+        <div class="logo">
+            <h1>CurrencyFlow</h1>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="about.html">About</a></li>
+                <li><a href="index.html">Dashboard</a></li>
+            </ul>
+
+            <button class="toggle">
+                <img width="25" height="25" src="https://img.icons8.com/ios-filled/100/menu-2.png" alt="menu-2" />
+            </button>
+        </nav>
+        <div class="menu">
+            <a href="about.html">About</a>
+            <a href="index.html">Dashboard</a>
+        </div>
+
+    </header>
+    <main>
+        <div class="hero">
+            <div class="from box">
+                <div class="sub-box">
+                    <div class="dropDown">
+                        <img src="https://flagcdn.com/w40/us.png" alt="img" class="img1">
+                        <select name="from" class="select1 selector">
+                            <option value="usd" data-country="us">USD</option>
+                            <option value="inr" data-country="in">INR</option>
+                            <option value="eur" data-country="eu">EUR</option>
+                            <option value="aud" data-country="au">AUD</option>
+                        </select>
+                    </div>
+                    <input type="text" class="input" placeholder="Enter amount">
+                </div>
+            </div>
+            <span class="icon"><i class="fa-duotone fa-solid fa-right-left"></i></span>
+            <div class="to box">
+                <div class="sub-box">
+                    <div class="dropDown">
+                        <img src="https://flagcdn.com/w40/in.png" alt="img" class="img2">
+                        <select name="to" class="select2 selector">
+                            <option value="inr" data-country="in">INR</option>
+                            <option value="usd" data-country="us">USD</option>
+                            <option value="eur" data-country="eu">EUR</option>
+                            <option value="aud" data-country="au">AUD</option>
+                        </select>
+                    </div>
+                    <p class="result">0</p>
+                </div>
+            </div>
+            <button class="btn">Convert</button>
+        </div>
+    </main>
+    <script src="script.js"></script>
+</body>
+
+</html>
